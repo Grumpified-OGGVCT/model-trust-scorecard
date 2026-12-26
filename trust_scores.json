@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T04:18:20.069842",
+  "generated_at": "2026-12-26T17:16:55.116151",
   "total_models": 50,
   "source_catalog": [
     {
       "source": "BenchLM",
       "url": "https://benchlm.ai/api/data/leaderboard",
-      "freshness": "2026-12-25"
+      "freshness": "2026-12-26"
     }
   ],
   "category_weights": {
@@ -19,9 +19,9 @@
     "math": 5.0
   },
   "ranking_lane_counts": {
+    "no_evidence": 14,
     "local_only": 27,
     "estimated": 7,
-    "no_evidence": 14,
     "provisional": 2
   },
   "confidence_distribution": {
@@ -55,7 +55,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:01.701877",
+      "evaluated_at": "2026-12-26T17:16:42.390271",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5",
@@ -131,12 +131,12 @@
       "source_evidence": [
         {
           "source": "BenchLM",
-          "freshness": "2026-12-25",
+          "freshness": "2026-12-26",
           "url": "https://benchlm.ai/api/data/leaderboard"
         }
       ],
       "source_freshness": {
-        "BenchLM": "2026-12-25"
+        "BenchLM": "2026-12-26"
       },
       "primary_leaderboard_source": "BenchLM",
       "primary_leaderboard_rank": 41,
@@ -179,7 +179,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:56.131655",
+      "evaluated_at": "2026-12-26T17:16:06.834099",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-opus-4-7",
@@ -228,12 +228,12 @@
       "source_evidence": [
         {
           "source": "BenchLM",
-          "freshness": "2026-12-25",
+          "freshness": "2026-12-26",
           "url": "https://benchlm.ai/api/data/leaderboard"
         }
       ],
       "source_freshness": {
-        "BenchLM": "2026-12-25"
+        "BenchLM": "2026-12-26"
       },
       "primary_leaderboard_source": "BenchLM",
       "primary_leaderboard_rank": 47,
@@ -243,7 +243,7 @@
         "agentic": 62.2,
         "coding": 65.1,
         "reasoning": 61.2,
-        "multimodal_grounded": 53.3,
+        "multimodal_grounded": 53.9,
         "knowledge": 60.5,
         "instruction_following": 62.0,
         "math": 61.5
@@ -276,7 +276,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:41.968265",
+      "evaluated_at": "2026-12-26T17:15:32.075510",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-mythos-preview",
@@ -349,7 +349,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:59.241541",
+      "evaluated_at": "2026-12-26T17:16:46.065275",
       "license": "unknown",
       "model_card": {
         "model_id": "deepseek-v4-pro",
@@ -424,7 +424,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:41.011424",
+      "evaluated_at": "2026-12-26T17:15:34.784681",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-opus-4-6",
@@ -518,7 +518,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 6,
-      "evaluated_at": "2026-12-26T04:17:15.525111",
+      "evaluated_at": "2026-12-26T17:15:47.758996",
       "license": "open",
       "model_card": {
         "model_id": "kimi-k2.6-cloud",
@@ -599,7 +599,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:28.122772",
+      "evaluated_at": "2026-12-26T17:16:09.027997",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v4-pro-high",
@@ -691,7 +691,7 @@
       "verified_count": 1,
       "refuted_count": 3,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:18:20.069842",
+      "evaluated_at": "2026-12-26T17:16:08.755901",
       "license": "proprietary",
       "model_card": {
         "model_id": "claude-opus-4.5",
@@ -775,7 +775,7 @@
       "verified_count": 0,
       "refuted_count": 1,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-26T04:17:02.534008",
+      "evaluated_at": "2026-12-26T17:15:30.466568",
       "license": "open",
       "model_card": {
         "model_id": "kimi-k2.5-cloud",
@@ -869,7 +869,7 @@
       "verified_count": 2,
       "refuted_count": 2,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-26T04:18:12.597502",
+      "evaluated_at": "2026-12-26T17:15:37.756490",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v3.2",
@@ -957,7 +957,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 5,
-      "evaluated_at": "2026-12-26T04:17:36.202362",
+      "evaluated_at": "2026-12-26T17:16:04.321471",
       "license": "open",
       "model_card": {
         "model_id": "nemotron-3-super-cloud",
@@ -1065,7 +1065,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 14,
-      "evaluated_at": "2026-12-26T04:16:59.840282",
+      "evaluated_at": "2026-12-26T17:15:48.583968",
       "license": "open",
       "model_card": {
         "model_id": "qwen3.5-cloud",
@@ -1165,7 +1165,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 7,
-      "evaluated_at": "2026-12-26T04:16:50.943477",
+      "evaluated_at": "2026-12-26T17:15:33.027311",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v4-flash-cloud",
@@ -1259,7 +1259,7 @@
       "verified_count": 0,
       "refuted_count": 4,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-26T04:17:31.629443",
+      "evaluated_at": "2026-12-26T17:16:41.086018",
       "license": "proprietary",
       "model_card": {
         "model_id": "gemini-2.5-pro",
@@ -1345,7 +1345,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 6,
-      "evaluated_at": "2026-12-26T04:18:07.917307",
+      "evaluated_at": "2026-12-26T17:15:38.648922",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-r1-14b",
@@ -1439,7 +1439,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:00.070658",
+      "evaluated_at": "2026-12-26T17:16:08.777918",
       "license": "open",
       "model_card": {
         "model_id": "devstral-2-123b-cloud",
@@ -1539,7 +1539,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 8,
-      "evaluated_at": "2026-12-26T04:17:01.577916",
+      "evaluated_at": "2026-12-26T17:15:40.624408",
       "license": "open",
       "model_card": {
         "model_id": "glm-5.1-cloud",
@@ -1643,7 +1643,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 7,
-      "evaluated_at": "2026-12-26T04:17:00.360039",
+      "evaluated_at": "2026-12-26T17:16:31.712050",
       "license": "restricted",
       "model_card": {
         "model_id": "minimax-m2.7-cloud",
@@ -1733,7 +1733,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:42.588773",
+      "evaluated_at": "2026-12-26T17:15:35.946619",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v",
@@ -1850,7 +1850,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:33.558286",
+      "evaluated_at": "2026-12-26T17:15:38.635445",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5v",
@@ -1967,7 +1967,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:30.734114",
+      "evaluated_at": "2026-12-26T17:16:07.727198",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v-flash",
@@ -2088,7 +2088,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:16:59.680411",
+      "evaluated_at": "2026-12-26T17:16:03.597873",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v-flashx",
@@ -2209,7 +2209,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:46.129422",
+      "evaluated_at": "2026-12-26T17:16:25.435749",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5-1",
@@ -2328,7 +2328,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:35.606970",
+      "evaluated_at": "2026-12-26T17:16:16.025322",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6",
@@ -2443,7 +2443,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:41.118765",
+      "evaluated_at": "2026-12-26T17:16:28.470541",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7",
@@ -2558,7 +2558,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:18:12.539070",
+      "evaluated_at": "2026-12-26T17:16:12.499848",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5",
@@ -2673,7 +2673,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:17:01.379679",
+      "evaluated_at": "2026-12-26T17:16:39.296076",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7-flash",
@@ -2792,7 +2792,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-26T04:16:58.686817",
+      "evaluated_at": "2026-12-26T17:16:22.919258",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7-flashx",
@@ -2911,7 +2911,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:41.775652",
+      "evaluated_at": "2026-12-26T17:16:22.949142",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5v-turbo",
@@ -3026,7 +3026,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:00.050040",
+      "evaluated_at": "2026-12-26T17:16:25.312210",
       "license": "proprietary",
       "model_card": {
         "model_id": "autoglm-phone-multilingual",
@@ -3141,7 +3141,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:44.446492",
+      "evaluated_at": "2026-12-26T17:15:49.018737",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-32b-0414-128k",
@@ -3248,7 +3248,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:38.652284",
+      "evaluated_at": "2026-12-26T17:16:55.116151",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5-turbo",
@@ -3361,7 +3361,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:18:01.853207",
+      "evaluated_at": "2026-12-26T17:16:41.010269",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-plus",
@@ -3472,7 +3472,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:34.339972",
+      "evaluated_at": "2026-12-26T17:15:27.597031",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-air",
@@ -3583,7 +3583,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:18:04.461577",
+      "evaluated_at": "2026-12-26T17:16:47.624844",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-airx",
@@ -3694,7 +3694,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-26T04:17:33.841724",
+      "evaluated_at": "2026-12-26T17:16:24.981780",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-flash",
@@ -3792,7 +3792,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:18:06.433901",
+      "evaluated_at": "2026-12-26T17:16:29.638533",
       "license": "open",
       "model_card": {
         "model_id": "gemma3-4b",
@@ -3867,7 +3867,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:53.559853",
+      "evaluated_at": "2026-12-26T17:15:36.367087",
       "license": "proprietary",
       "model_card": {
         "model_id": "cogvideox-3",
@@ -3934,7 +3934,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:56.797888",
+      "evaluated_at": "2026-12-26T17:15:35.219578",
       "license": "proprietary",
       "model_card": {
         "model_id": "cogview-4-250304",
@@ -4005,7 +4005,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:18:11.219411",
+      "evaluated_at": "2026-12-26T17:16:05.645427",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-asr-2512",
@@ -4080,7 +4080,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:58.983691",
+      "evaluated_at": "2026-12-26T17:16:07.812413",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-sonnet-4-6",
@@ -4153,7 +4153,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:01.576936",
+      "evaluated_at": "2026-12-26T17:16:08.510980",
       "license": "open",
       "model_card": {
         "model_id": "cogito-2.1-671b-cloud",
@@ -4228,7 +4228,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:53.110061",
+      "evaluated_at": "2026-12-26T17:15:37.410735",
       "license": "open",
       "model_card": {
         "model_id": "cogito-14b",
@@ -4301,7 +4301,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:18:10.710096",
+      "evaluated_at": "2026-12-26T17:15:35.615976",
       "license": "open",
       "model_card": {
         "model_id": "deepcoder",
@@ -4370,7 +4370,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:02.969240",
+      "evaluated_at": "2026-12-26T17:16:49.432637",
       "license": "open",
       "model_card": {
         "model_id": "embeddinggemma",
@@ -4441,7 +4441,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:32.259796",
+      "evaluated_at": "2026-12-26T17:16:02.808751",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-opus-4-6-fast",
@@ -4512,7 +4512,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:16:57.041793",
+      "evaluated_at": "2026-12-26T17:15:31.414351",
       "license": "unknown",
       "model_card": {
         "model_id": "bytedance-seed-2-0-lite",
@@ -4581,7 +4581,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:33.271230",
+      "evaluated_at": "2026-12-26T17:15:31.724387",
       "license": "unknown",
       "model_card": {
         "model_id": "bytedance-seed-2-0-mini",
@@ -4650,7 +4650,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:17:33.565971",
+      "evaluated_at": "2026-12-26T17:16:38.957251",
       "license": "unknown",
       "model_card": {
         "model_id": "arcee-ai-trinity-large-thinking",
@@ -4719,7 +4719,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-26T04:18:18.083339",
+      "evaluated_at": "2026-12-26T17:15:36.423000",
       "license": "unknown",
       "model_card": {
         "model_id": "aion-labs-aion-2-0",
