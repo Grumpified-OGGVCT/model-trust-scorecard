@@ -1,13 +1,7 @@
 {
-  "generated_at": "2026-12-31T19:27:26.272341",
+  "generated_at": "2027-01-01T05:02:27.261728",
   "total_models": 50,
-  "source_catalog": [
-    {
-      "source": "BenchLM",
-      "url": "https://benchlm.ai/api/data/leaderboard",
-      "freshness": "2026-12-31"
-    }
-  ],
+  "source_catalog": [],
   "category_weights": {
     "agentic": 22.0,
     "coding": 20.0,
@@ -19,249 +13,16 @@
     "math": 5.0
   },
   "ranking_lane_counts": {
-    "local_only": 27,
-    "estimated": 7,
     "no_evidence": 14,
-    "provisional": 2
+    "local_only": 28,
+    "estimated": 8
   },
   "confidence_distribution": {
-    "Low confidence": 41,
-    "Low / estimated": 7,
-    "Moderate confidence": 1,
-    "Sourced external": 1
+    "Low confidence": 42,
+    "Low / estimated": 8
   },
   "snapshot_methodology_version": "benchlm-aa-source-evidence-v1",
   "scores": [
-    {
-      "model_id": "glm-5",
-      "display_name": "GLM 5",
-      "vendor": "Z.ai",
-      "trust_score": 13.5,
-      "breakdown": {
-        "coverage_score": 7.5,
-        "verification_score": 0.0,
-        "performance_gap_score": 6.0,
-        "openness_score": 0.0,
-        "safety_score": 0.0,
-        "use_case_scores": {
-          "coding": 61.2,
-          "reasoning": 74.0
-        }
-      },
-      "use_case_scores": {
-        "coding": 61.2,
-        "reasoning": 74.0
-      },
-      "total_claims": 3,
-      "verified_count": 0,
-      "refuted_count": 0,
-      "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:47.960230",
-      "license": "proprietary",
-      "model_card": {
-        "model_id": "glm-5",
-        "display_name": "GLM 5",
-        "vendor": "Z.ai",
-        "card_url": "https://openrouter.ai/models/glm-5",
-        "card_text": "GLM-5 from Zhipu AI (z.ai).\n\n**Model Type:** Language Model\n**Concurrency Limit:** 2\n**Parameters:** 9B\n**Context Window:** 202,752 tokens\n**Language Support:** Chinese, English, multilingual\n**API:** Available via z.ai platform\n**Use Cases:** general text generation and analysis\n\nComparative metadata: weekly tokens 203B; context window 202,752 tokens; released 2026-02-11; pricing $0.6/M input and $2.08/M output.",
-        "license_kind": "proprietary",
-        "architecture": null,
-        "parameter_count_billions": 9.0,
-        "total_parameter_count_billions": null,
-        "context_window_tokens": 202752,
-        "release_date": "2026-02-11T00:00:00",
-        "tags": [
-          "api",
-          "chinese",
-          "coding",
-          "long-context",
-          "multilingual",
-          "reasoning",
-          "text"
-        ],
-        "pricing_per_1k_input_usd": 0.0006,
-        "pricing_per_1k_output_usd": 0.00208,
-        "weekly_tokens": "203B",
-        "hallucination_rate": null,
-        "structured_output_error_rate": null,
-        "artificial_analysis_intelligence_index": null,
-        "artificial_analysis_coding_index": null,
-        "artificial_analysis_agentic_index": null,
-        "leaderboard_source": null,
-        "leaderboard_rank": null,
-        "leaderboard_score": null,
-        "capability_rank": null,
-        "benchmark_claims": [
-          {
-            "benchmark": "MMLU",
-            "metric": "accuracy",
-            "value": 74.0,
-            "source": "z.ai reported",
-            "source_url": null,
-            "raw": null
-          },
-          {
-            "benchmark": "C-Eval",
-            "metric": "accuracy",
-            "value": 70.5,
-            "source": "z.ai reported",
-            "source_url": null,
-            "raw": null
-          },
-          {
-            "benchmark": "HumanEval",
-            "metric": "pass@1",
-            "value": 61.2,
-            "source": "z.ai reported",
-            "source_url": null,
-            "raw": null
-          }
-        ]
-      },
-      "tags": [
-        "api",
-        "chinese",
-        "coding",
-        "long-context",
-        "multilingual",
-        "reasoning",
-        "text"
-      ],
-      "ranking_lane": "provisional",
-      "confidence_tier": "Sourced external",
-      "source_evidence": [
-        {
-          "source": "BenchLM",
-          "freshness": "2026-12-31",
-          "url": "https://benchlm.ai/api/data/leaderboard"
-        }
-      ],
-      "source_freshness": {
-        "BenchLM": "2026-12-31"
-      },
-      "primary_leaderboard_source": "BenchLM",
-      "primary_leaderboard_rank": 44,
-      "primary_leaderboard_score": 66.1,
-      "benchlm_mode": "bench-align-v5",
-      "benchlm_category_scores": {
-        "agentic": 67.3,
-        "coding": 67.8,
-        "reasoning": 63.0,
-        "multimodal_grounded": 68.1,
-        "math": 62.7
-      },
-      "artificial_analysis_scores": {},
-      "category_coverage": {
-        "covered": 5,
-        "total": 8,
-        "categories": [
-          "agentic",
-          "coding",
-          "math",
-          "multimodal_grounded",
-          "reasoning"
-        ]
-      },
-      "rankable_benchmark_count": 6,
-      "rankable_category_count": 5
-    },
-    {
-      "model_id": "anthropic-claude-opus-4-7",
-      "display_name": "Claude Opus 4.7 (Adaptive)",
-      "vendor": "Anthropic",
-      "trust_score": null,
-      "breakdown": {},
-      "use_case_scores": {},
-      "total_claims": 0,
-      "verified_count": 0,
-      "refuted_count": 0,
-      "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:10.314254",
-      "license": "proprietary",
-      "model_card": {
-        "model_id": "anthropic-claude-opus-4-7",
-        "display_name": "Claude Opus 4.7 (Adaptive)",
-        "vendor": "Anthropic",
-        "card_url": "https://openrouter.ai/models/anthropic-claude-opus-4-7",
-        "card_text": "Claude Opus 4.7 (Adaptive) is a comparative catalog entry for Anthropic.\n\nWeekly tokens: 1.17T.\nContext Window: 1,000,000 tokens.\nReleased: 2026-04-16.\nPricing: $5 per 1M input tokens and $25 per 1M output tokens.\nCapabilities: text, reasoning, coding, agentic, long context, safety.\n\nBenchLM reference: rank #5, overall score 71.",
-        "license_kind": "proprietary",
-        "architecture": null,
-        "parameter_count_billions": null,
-        "total_parameter_count_billions": null,
-        "context_window_tokens": 1000000,
-        "release_date": "2026-04-16T00:00:00",
-        "tags": [
-          "agentic",
-          "coding",
-          "long-context",
-          "reasoning",
-          "safety",
-          "text"
-        ],
-        "pricing_per_1k_input_usd": 0.005,
-        "pricing_per_1k_output_usd": 0.025,
-        "weekly_tokens": "1.17T",
-        "hallucination_rate": null,
-        "structured_output_error_rate": null,
-        "artificial_analysis_intelligence_index": null,
-        "artificial_analysis_coding_index": null,
-        "artificial_analysis_agentic_index": null,
-        "leaderboard_source": "BenchLM",
-        "leaderboard_rank": 5,
-        "leaderboard_score": 71.0,
-        "capability_rank": null,
-        "benchmark_claims": []
-      },
-      "tags": [
-        "agentic",
-        "coding",
-        "long-context",
-        "reasoning",
-        "safety",
-        "text"
-      ],
-      "ranking_lane": "provisional",
-      "confidence_tier": "Moderate confidence",
-      "source_evidence": [
-        {
-          "source": "BenchLM",
-          "freshness": "2026-12-31",
-          "url": "https://benchlm.ai/api/data/leaderboard"
-        }
-      ],
-      "source_freshness": {
-        "BenchLM": "2026-12-31"
-      },
-      "primary_leaderboard_source": "BenchLM",
-      "primary_leaderboard_rank": 50,
-      "primary_leaderboard_score": 63.5,
-      "benchlm_mode": "bench-align-v5",
-      "benchlm_category_scores": {
-        "agentic": 62.1,
-        "coding": 65.2,
-        "reasoning": 61.1,
-        "multimodal_grounded": 54.1,
-        "knowledge": 60.0,
-        "instruction_following": 61.8,
-        "math": 61.4
-      },
-      "artificial_analysis_scores": {},
-      "category_coverage": {
-        "covered": 7,
-        "total": 8,
-        "categories": [
-          "agentic",
-          "coding",
-          "instruction_following",
-          "knowledge",
-          "math",
-          "multimodal_grounded",
-          "reasoning"
-        ]
-      },
-      "rankable_benchmark_count": 8,
-      "rankable_category_count": 7
-    },
     {
       "model_id": "anthropic-claude-mythos-preview",
       "display_name": "Claude Mythos Preview",
@@ -273,7 +34,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:29.312576",
+      "evaluated_at": "2027-01-01T05:01:06.292541",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-mythos-preview",
@@ -346,7 +107,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:55.194826",
+      "evaluated_at": "2027-01-01T05:01:37.676911",
       "license": "unknown",
       "model_card": {
         "model_id": "deepseek-v4-pro",
@@ -421,7 +182,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:44.582771",
+      "evaluated_at": "2027-01-01T05:01:27.782085",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-opus-4-6",
@@ -482,6 +243,79 @@
       "rankable_category_count": 0
     },
     {
+      "model_id": "anthropic-claude-opus-4-7",
+      "display_name": "Claude Opus 4.7 (Adaptive)",
+      "vendor": "Anthropic",
+      "trust_score": null,
+      "breakdown": {},
+      "use_case_scores": {},
+      "total_claims": 0,
+      "verified_count": 0,
+      "refuted_count": 0,
+      "unverifiable_count": 0,
+      "evaluated_at": "2027-01-01T05:01:09.728240",
+      "license": "proprietary",
+      "model_card": {
+        "model_id": "anthropic-claude-opus-4-7",
+        "display_name": "Claude Opus 4.7 (Adaptive)",
+        "vendor": "Anthropic",
+        "card_url": "https://openrouter.ai/models/anthropic-claude-opus-4-7",
+        "card_text": "Claude Opus 4.7 (Adaptive) is a comparative catalog entry for Anthropic.\n\nWeekly tokens: 1.17T.\nContext Window: 1,000,000 tokens.\nReleased: 2026-04-16.\nPricing: $5 per 1M input tokens and $25 per 1M output tokens.\nCapabilities: text, reasoning, coding, agentic, long context, safety.\n\nBenchLM reference: rank #5, overall score 71.",
+        "license_kind": "proprietary",
+        "architecture": null,
+        "parameter_count_billions": null,
+        "total_parameter_count_billions": null,
+        "context_window_tokens": 1000000,
+        "release_date": "2026-04-16T00:00:00",
+        "tags": [
+          "agentic",
+          "coding",
+          "long-context",
+          "reasoning",
+          "safety",
+          "text"
+        ],
+        "pricing_per_1k_input_usd": 0.005,
+        "pricing_per_1k_output_usd": 0.025,
+        "weekly_tokens": "1.17T",
+        "hallucination_rate": null,
+        "structured_output_error_rate": null,
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "leaderboard_source": "BenchLM",
+        "leaderboard_rank": 5,
+        "leaderboard_score": 71.0,
+        "capability_rank": null,
+        "benchmark_claims": []
+      },
+      "tags": [
+        "agentic",
+        "coding",
+        "long-context",
+        "reasoning",
+        "safety",
+        "text"
+      ],
+      "ranking_lane": "estimated",
+      "confidence_tier": "Low / estimated",
+      "source_evidence": [],
+      "source_freshness": {},
+      "primary_leaderboard_source": null,
+      "primary_leaderboard_rank": null,
+      "primary_leaderboard_score": null,
+      "benchlm_mode": null,
+      "benchlm_category_scores": {},
+      "artificial_analysis_scores": {},
+      "category_coverage": {
+        "covered": 0,
+        "total": 8,
+        "categories": []
+      },
+      "rankable_benchmark_count": 0,
+      "rankable_category_count": 0
+    },
+    {
       "model_id": "kimi-k2.6-cloud",
       "display_name": "Kimi 2.6",
       "vendor": "Moonshot AI",
@@ -515,7 +349,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 6,
-      "evaluated_at": "2026-12-31T19:26:11.080676",
+      "evaluated_at": "2027-01-01T05:01:06.864996",
       "license": "open",
       "model_card": {
         "model_id": "kimi-k2.6-cloud",
@@ -596,7 +430,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:47.058553",
+      "evaluated_at": "2027-01-01T05:01:56.148967",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v4-pro-high",
@@ -688,7 +522,7 @@
       "verified_count": 1,
       "refuted_count": 3,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:12.908455",
+      "evaluated_at": "2027-01-01T05:01:34.502678",
       "license": "proprietary",
       "model_card": {
         "model_id": "claude-opus-4.5",
@@ -772,7 +606,7 @@
       "verified_count": 0,
       "refuted_count": 1,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-31T19:26:12.229789",
+      "evaluated_at": "2027-01-01T05:01:37.477017",
       "license": "open",
       "model_card": {
         "model_id": "kimi-k2.5-cloud",
@@ -866,7 +700,7 @@
       "verified_count": 2,
       "refuted_count": 2,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-31T19:26:50.742528",
+      "evaluated_at": "2027-01-01T05:01:51.641858",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v3.2",
@@ -954,7 +788,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 5,
-      "evaluated_at": "2026-12-31T19:26:14.766853",
+      "evaluated_at": "2027-01-01T05:01:37.496445",
       "license": "open",
       "model_card": {
         "model_id": "nemotron-3-super-cloud",
@@ -1062,7 +896,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 14,
-      "evaluated_at": "2026-12-31T19:26:12.343525",
+      "evaluated_at": "2027-01-01T05:01:07.008608",
       "license": "open",
       "model_card": {
         "model_id": "qwen3.5-cloud",
@@ -1162,7 +996,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 7,
-      "evaluated_at": "2026-12-31T19:26:09.247641",
+      "evaluated_at": "2027-01-01T05:01:08.595789",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-v4-flash-cloud",
@@ -1256,7 +1090,7 @@
       "verified_count": 0,
       "refuted_count": 4,
       "unverifiable_count": 2,
-      "evaluated_at": "2026-12-31T19:26:47.218328",
+      "evaluated_at": "2027-01-01T05:01:17.949736",
       "license": "proprietary",
       "model_card": {
         "model_id": "gemini-2.5-pro",
@@ -1342,7 +1176,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 6,
-      "evaluated_at": "2026-12-31T19:26:20.728560",
+      "evaluated_at": "2027-01-01T05:01:46.240092",
       "license": "open",
       "model_card": {
         "model_id": "deepseek-r1-14b",
@@ -1436,7 +1270,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:26:18.683518",
+      "evaluated_at": "2027-01-01T05:01:06.610124",
       "license": "open",
       "model_card": {
         "model_id": "devstral-2-123b-cloud",
@@ -1536,7 +1370,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 8,
-      "evaluated_at": "2026-12-31T19:26:15.681098",
+      "evaluated_at": "2027-01-01T05:01:13.602535",
       "license": "open",
       "model_card": {
         "model_id": "glm-5.1-cloud",
@@ -1640,7 +1474,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 7,
-      "evaluated_at": "2026-12-31T19:26:18.252165",
+      "evaluated_at": "2027-01-01T05:01:22.456443",
       "license": "restricted",
       "model_card": {
         "model_id": "minimax-m2.7-cloud",
@@ -1730,7 +1564,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:14.996611",
+      "evaluated_at": "2027-01-01T05:01:11.436597",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v",
@@ -1847,7 +1681,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:26:54.104085",
+      "evaluated_at": "2027-01-01T05:01:38.874979",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5v",
@@ -1964,7 +1798,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:19.552278",
+      "evaluated_at": "2027-01-01T05:01:51.447486",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v-flash",
@@ -2085,7 +1919,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:15.985281",
+      "evaluated_at": "2027-01-01T05:01:53.191310",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6v-flashx",
@@ -2206,7 +2040,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:08.668706",
+      "evaluated_at": "2027-01-01T05:02:09.001975",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5-1",
@@ -2325,7 +2159,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:26:50.805439",
+      "evaluated_at": "2027-01-01T05:01:38.306205",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-6",
@@ -2440,7 +2274,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:26:52.574977",
+      "evaluated_at": "2027-01-01T05:01:49.611421",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7",
@@ -2555,7 +2389,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:26:43.752738",
+      "evaluated_at": "2027-01-01T05:02:09.207993",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5",
@@ -2670,7 +2504,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:21.842544",
+      "evaluated_at": "2027-01-01T05:01:59.465280",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7-flash",
@@ -2789,7 +2623,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 4,
-      "evaluated_at": "2026-12-31T19:27:18.467870",
+      "evaluated_at": "2027-01-01T05:02:10.466286",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-7-flashx",
@@ -2908,7 +2742,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:27:26.272341",
+      "evaluated_at": "2027-01-01T05:02:00.576442",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5v-turbo",
@@ -3023,7 +2857,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:16.835950",
+      "evaluated_at": "2027-01-01T05:01:23.081976",
       "license": "proprietary",
       "model_card": {
         "model_id": "autoglm-phone-multilingual",
@@ -3138,7 +2972,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:27:19.287078",
+      "evaluated_at": "2027-01-01T05:02:10.331532",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-32b-0414-128k",
@@ -3222,6 +3056,119 @@
       "rankable_category_count": 0
     },
     {
+      "model_id": "glm-5",
+      "display_name": "GLM 5",
+      "vendor": "Z.ai",
+      "trust_score": 13.5,
+      "breakdown": {
+        "coverage_score": 7.5,
+        "verification_score": 0.0,
+        "performance_gap_score": 6.0,
+        "openness_score": 0.0,
+        "safety_score": 0.0,
+        "use_case_scores": {
+          "coding": 61.2,
+          "reasoning": 74.0
+        }
+      },
+      "use_case_scores": {
+        "coding": 61.2,
+        "reasoning": 74.0
+      },
+      "total_claims": 3,
+      "verified_count": 0,
+      "refuted_count": 0,
+      "unverifiable_count": 3,
+      "evaluated_at": "2027-01-01T05:02:06.569975",
+      "license": "proprietary",
+      "model_card": {
+        "model_id": "glm-5",
+        "display_name": "GLM 5",
+        "vendor": "Z.ai",
+        "card_url": "https://openrouter.ai/models/glm-5",
+        "card_text": "GLM-5 from Zhipu AI (z.ai).\n\n**Model Type:** Language Model\n**Concurrency Limit:** 2\n**Parameters:** 9B\n**Context Window:** 202,752 tokens\n**Language Support:** Chinese, English, multilingual\n**API:** Available via z.ai platform\n**Use Cases:** general text generation and analysis\n\nComparative metadata: weekly tokens 203B; context window 202,752 tokens; released 2026-02-11; pricing $0.6/M input and $2.08/M output.",
+        "license_kind": "proprietary",
+        "architecture": null,
+        "parameter_count_billions": 9.0,
+        "total_parameter_count_billions": null,
+        "context_window_tokens": 202752,
+        "release_date": "2026-02-11T00:00:00",
+        "tags": [
+          "api",
+          "chinese",
+          "coding",
+          "long-context",
+          "multilingual",
+          "reasoning",
+          "text"
+        ],
+        "pricing_per_1k_input_usd": 0.0006,
+        "pricing_per_1k_output_usd": 0.00208,
+        "weekly_tokens": "203B",
+        "hallucination_rate": null,
+        "structured_output_error_rate": null,
+        "artificial_analysis_intelligence_index": null,
+        "artificial_analysis_coding_index": null,
+        "artificial_analysis_agentic_index": null,
+        "leaderboard_source": null,
+        "leaderboard_rank": null,
+        "leaderboard_score": null,
+        "capability_rank": null,
+        "benchmark_claims": [
+          {
+            "benchmark": "MMLU",
+            "metric": "accuracy",
+            "value": 74.0,
+            "source": "z.ai reported",
+            "source_url": null,
+            "raw": null
+          },
+          {
+            "benchmark": "C-Eval",
+            "metric": "accuracy",
+            "value": 70.5,
+            "source": "z.ai reported",
+            "source_url": null,
+            "raw": null
+          },
+          {
+            "benchmark": "HumanEval",
+            "metric": "pass@1",
+            "value": 61.2,
+            "source": "z.ai reported",
+            "source_url": null,
+            "raw": null
+          }
+        ]
+      },
+      "tags": [
+        "api",
+        "chinese",
+        "coding",
+        "long-context",
+        "multilingual",
+        "reasoning",
+        "text"
+      ],
+      "ranking_lane": "local_only",
+      "confidence_tier": "Low confidence",
+      "source_evidence": [],
+      "source_freshness": {},
+      "primary_leaderboard_source": null,
+      "primary_leaderboard_rank": null,
+      "primary_leaderboard_score": null,
+      "benchlm_mode": null,
+      "benchlm_category_scores": {},
+      "artificial_analysis_scores": {},
+      "category_coverage": {
+        "covered": 0,
+        "total": 8,
+        "categories": []
+      },
+      "rankable_benchmark_count": 0,
+      "rankable_category_count": 0
+    },
+    {
       "model_id": "glm-5-turbo",
       "display_name": "GLM 5 Turbo",
       "vendor": "Z.ai",
@@ -3245,7 +3192,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:27:02.544839",
+      "evaluated_at": "2027-01-01T05:02:20.910412",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-5-turbo",
@@ -3358,7 +3305,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:27:07.645126",
+      "evaluated_at": "2027-01-01T05:02:27.261728",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-plus",
@@ -3469,7 +3416,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:49.872602",
+      "evaluated_at": "2027-01-01T05:01:32.492991",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-air",
@@ -3580,7 +3527,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:43.798390",
+      "evaluated_at": "2027-01-01T05:01:38.065635",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-airx",
@@ -3691,7 +3638,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 3,
-      "evaluated_at": "2026-12-31T19:26:57.647328",
+      "evaluated_at": "2027-01-01T05:01:34.146896",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-4-5-flash",
@@ -3789,7 +3736,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:27:16.052264",
+      "evaluated_at": "2027-01-01T05:02:01.998443",
       "license": "open",
       "model_card": {
         "model_id": "gemma3-4b",
@@ -3864,7 +3811,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:10.581224",
+      "evaluated_at": "2027-01-01T05:01:09.351019",
       "license": "proprietary",
       "model_card": {
         "model_id": "cogvideox-3",
@@ -3931,7 +3878,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:27:23.547969",
+      "evaluated_at": "2027-01-01T05:02:17.761058",
       "license": "proprietary",
       "model_card": {
         "model_id": "cogview-4-250304",
@@ -4002,7 +3949,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:44.487404",
+      "evaluated_at": "2027-01-01T05:02:11.732560",
       "license": "proprietary",
       "model_card": {
         "model_id": "glm-asr-2512",
@@ -4077,7 +4024,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:10.101328",
+      "evaluated_at": "2027-01-01T05:01:21.052109",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-sonnet-4-6",
@@ -4150,7 +4097,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:11.254699",
+      "evaluated_at": "2027-01-01T05:01:38.061285",
       "license": "open",
       "model_card": {
         "model_id": "cogito-2.1-671b-cloud",
@@ -4225,7 +4172,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:13.845678",
+      "evaluated_at": "2027-01-01T05:02:01.457786",
       "license": "open",
       "model_card": {
         "model_id": "cogito-14b",
@@ -4298,7 +4245,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:40.899788",
+      "evaluated_at": "2027-01-01T05:02:04.485458",
       "license": "open",
       "model_card": {
         "model_id": "deepcoder",
@@ -4367,7 +4314,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:52.162512",
+      "evaluated_at": "2027-01-01T05:02:04.808146",
       "license": "open",
       "model_card": {
         "model_id": "embeddinggemma",
@@ -4438,7 +4385,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:27:04.585692",
+      "evaluated_at": "2027-01-01T05:01:06.801809",
       "license": "proprietary",
       "model_card": {
         "model_id": "anthropic-claude-opus-4-6-fast",
@@ -4509,7 +4456,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:27:20.772173",
+      "evaluated_at": "2027-01-01T05:01:07.473848",
       "license": "unknown",
       "model_card": {
         "model_id": "bytedance-seed-2-0-lite",
@@ -4578,7 +4525,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:30.773860",
+      "evaluated_at": "2027-01-01T05:01:11.708114",
       "license": "unknown",
       "model_card": {
         "model_id": "bytedance-seed-2-0-mini",
@@ -4647,7 +4594,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:14.314212",
+      "evaluated_at": "2027-01-01T05:01:07.518605",
       "license": "unknown",
       "model_card": {
         "model_id": "arcee-ai-trinity-large-thinking",
@@ -4716,7 +4663,7 @@
       "verified_count": 0,
       "refuted_count": 0,
       "unverifiable_count": 0,
-      "evaluated_at": "2026-12-31T19:26:10.782011",
+      "evaluated_at": "2027-01-01T05:01:33.712381",
       "license": "unknown",
       "model_card": {
         "model_id": "aion-labs-aion-2-0",
